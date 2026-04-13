@@ -1,0 +1,40 @@
+# Environment variables
+.env
+
+#  Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+#  Virtual environments
+venv/
+.venv/
+env/
+
+#  Database files
+*.db
+*.sqlite3
+
+# Flask instance folder
+instance/
+
+# Migrations 
+migrations/versions/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+#  Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
